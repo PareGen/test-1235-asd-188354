@@ -1,0 +1,9 @@
+// AUTO-GENERATED MODULES - Add these to app.module.ts imports array
+import { DatasModule } from './modules/datas/datas.module';
+import { SubscriptionsModule } from './modules/subscriptions/subscriptions.module';
+import { NotificationsModule } from './modules/notifications/notifications.module';
+
+// Add to @Module imports array:
+// DatasModule,
+// SubscriptionsModule,
+// NotificationsModule

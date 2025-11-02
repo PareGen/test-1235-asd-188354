@@ -1,0 +1,12 @@
+'use client';
+
+import { Card, Button, CardContent } from '@saas-template/ui';
+
+export default function PricingPage() {
+  return (
+    <div className="container mx-auto py-8">
+      <h1 className="text-3xl font-bold mb-6">Pricing</h1>
+      <p className="text-muted-foreground">Details the subscription plans and pricing options available for users.</p>
+    </div>
+  );
+}
